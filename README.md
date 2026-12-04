@@ -409,10 +409,40 @@ Before publishing a significant change:
 - [ ] Verify GitHub, ORCID, Google Scholar, and LinkedIn links.
 - [ ] Confirm the GitHub Pages deployment succeeds.
 
-## License
+## Licensing
 
-No `LICENSE` file is included in the current project archive. Without an explicit license, visitors should not assume that the source code or content is licensed for reuse. Add a license file if you want to grant specific reuse and redistribution permissions.
+This repository contains different kinds of material. The licenses below apply to different parts of the project and should not be interpreted as granting rights over material outside their stated scope.
 
+### 1. Website source code — MIT License
+
+The original source code used to build and operate this website is licensed under the **MIT License**. This includes the original website implementation, such as its HTML, CSS, Liquid templates, and configuration code, to the extent that these files are authored by the repository owner.
+
+See [`LICENSE`](LICENSE).
+
+The MIT License does not grant rights to the personal materials expressly excluded below, nor to third-party material whose rights belong to someone else.
+
+### 2. Academic and educational content — CC BY-NC 4.0
+
+Original academic and educational content published in this repository is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license, unless a page or item states otherwise.
+
+This category may include original written explanations, research descriptions, tutorials, and educational materials. Reuse must provide appropriate credit, link to the license, and indicate whether changes were made. The material may not be used for commercial purposes under this license.
+
+- License summary: <https://creativecommons.org/licenses/by-nc/4.0/>
+- Legal code: <https://creativecommons.org/licenses/by-nc/4.0/legalcode>
+
+See [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) for the scope and attribution guidance.
+
+### 3. Photography and personal identity — All rights reserved
+
+The author's personal photographs, portrait, name, signature, personal identity elements, and other specifically identified personal materials are **not** licensed under the MIT License or CC BY-NC 4.0. All rights are reserved unless explicit written permission or a separate license states otherwise.
+
+See [`LICENSE-PERSONAL-MATERIALS.md`](LICENSE-PERSONAL-MATERIALS.md).
+
+### Third-party materials
+
+Third-party logos, trademarks, institutional identities, publications, figures, photographs, datasets, software, and other externally sourced materials are not automatically covered by the licenses above. Their original rights and license terms remain applicable. Permission must be obtained where required.
+
+If a specific file, page, image, or collection item has its own license or rights notice, that specific notice takes precedence for that material.
 ---
 
 # Português
@@ -536,3 +566,15 @@ Antes de publicar, confira o build local, as páginas nos dois idiomas, os links
 ### Licença
 
 O arquivo ZIP atual não contém um arquivo `LICENSE`. Portanto, não há uma licença explícita concedendo permissões de reutilização ou redistribuição do código e do conteúdo. Adicione uma licença caso queira definir essas permissões.
+
+
+### Licenciamento
+
+Este repositório contém diferentes tipos de materiais, e cada licença possui um escopo específico:
+
+- **Código-fonte do site:** licenciado sob a MIT License. Consulte [`LICENSE`](LICENSE).
+- **Conteúdo acadêmico e educacional original:** licenciado sob Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), salvo indicação diferente na página ou no item. Consulte [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
+- **Fotografias pessoais e identidade:** todos os direitos reservados; não estão incluídas nas licenças MIT ou CC BY-NC 4.0. Consulte [`LICENSE-PERSONAL-MATERIALS.md`](LICENSE-PERSONAL-MATERIALS.md).
+
+Materiais de terceiros, como logotipos, marcas, figuras, fotografias, publicações e softwares, permanecem sujeitos às respectivas licenças e aos direitos de seus titulares. As licenças deste repositório não concedem direitos sobre esses materiais.
+
