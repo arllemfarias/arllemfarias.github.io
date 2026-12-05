@@ -4,6 +4,7 @@ lang: en
 summary: "A starting point for documenting a reusable resource."
 category: "MATLAB"
 date: 2026-12-02
+translation_pt: "/templates/pt-2026-12-02-example-template/"
 ---
 
 ## Description

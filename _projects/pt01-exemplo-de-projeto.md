@@ -3,7 +3,8 @@ title: "Exemplo de Projeto 01 [PT]"
 lang: pt
 summary: "Um ponto de partida pra documentar projetos de engenharia."
 category: "Engenharia"
-date: 03-12-2026
+date: 2026-12-02
+translation_en: "/projects/en01-example-project/"
 ---
 
 ## Resumo

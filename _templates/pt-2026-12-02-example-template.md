@@ -4,6 +4,7 @@ lang: pt
 summary: "Um ponto de partida para documentar recursos reutilizáveis."
 category: "MATLAB"
 date: 2026-12-02
+translation_en: "/templates/en-2026-12-02-example-template/"
 ---
 
 ## Descrição

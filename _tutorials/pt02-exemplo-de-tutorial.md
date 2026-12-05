@@ -3,7 +3,8 @@ title: "Exemplo de tutorial 02 [PT]"
 lang: pt
 summary: "Um ponto de partida para um tutorial técnico."
 category: "Sistema de controle"
-date: 03-12-2026
+date: 2026-12-03
+translation_en: "/tutorials/en02-exemplo-de-tutorial/"
 ---
 
 ## Resumo

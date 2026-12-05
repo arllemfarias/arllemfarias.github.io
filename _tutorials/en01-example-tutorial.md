@@ -4,6 +4,7 @@ lang: en
 summary: "A starting point for a technical tutorial."
 category: "Control systems"
 date: 2026-12-03
+translation_pt: "/tutorials/pt01-exemplo-de-tutorial/"
 ---
 
 ## Overview
