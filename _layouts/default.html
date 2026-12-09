@@ -5,7 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ page.title }} · Arllem Farias</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+    <!-- MathJax configuration -->
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['\\(', '\\)']],
+          displayMath: [['\\[', '\\]'], ['$$', '$$']],
+		  tags: 'ams'
+        },
+        options: {
+          skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+        }
+      };
+    </script>
+
+    <!-- MathJax library -->
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
   </head>
+
   <body>
     <div class="shell">
       {% unless page.url == '/en/' or page.url == '/pt/' %}
@@ -16,10 +34,10 @@
 
       <footer class="footer">
         © {{ site.time | date: "%Y" }} Arllem Farias ·
-		<a href="https://github.com/arllemfarias">GitHub</a> ·
-		<a href="https://orcid.org/0000-0002-9424-2590">ORCID</a> ·
-		<a href="https://scholar.google.com/">Google Scholar</a> ·
-		<a href="https://br.linkedin.com/in/arllemfarias">LinkedIn</a>
+        <a href="https://github.com/arllemfarias">GitHub</a> ·
+        <a href="https://orcid.org/0000-0002-9424-2590">ORCID</a> ·
+        <a href="https://scholar.google.com/">Google Scholar</a> ·
+        <a href="https://br.linkedin.com/in/arllemfarias">LinkedIn</a>
       </footer>
     </div>
   </body>
